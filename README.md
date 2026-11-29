@@ -2,7 +2,7 @@
 
 A full-stack campus placement tracking web application designed in **Figma** and built with **Python, Streamlit, and SQLite**. It helps final-year students organize job applications, monitor upcoming test/interview deadlines, and visualize placement progress in one clean dashboard.
 
-🔗 **Live Demo:** `[PASTE_YOUR_LIVE_STREAMLIT_URL_HERE]`
+🔗 **Live Demo:** https://trackmyplacement-app.streamlit.app/
 
 ---
 
@@ -58,5 +58,5 @@ A full-stack campus placement tracking web application designed in **Figma** and
 
 1. Clone this repository:
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/TrackMyPlacement.git](https://github.com/YOUR_USERNAME/TrackMyPlacement.git)
+   git clone https://github.com/SireeshaPosapoina/TrackMyPlacement.git
    cd TrackMyPlacement
